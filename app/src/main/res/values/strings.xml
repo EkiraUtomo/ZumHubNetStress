@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ZumHub NetStress</string>
+    <string name="url_hint">URL to test</string>
+    <string name="run_test">Run test</string>
+    <string name="result_idle">Enter a URL and tap Run test.</string>
+    <string name="result_running">Testing…</string>
+    <string name="result_empty_url">Enter a URL first.</string>
+    <string name="result_ok">HTTP %1$d in %2$d ms</string>
+    <string name="result_error">Error: %1$s</string>
+</resources>
